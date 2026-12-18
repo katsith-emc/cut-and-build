@@ -11,7 +11,7 @@ Cut & Build is an artistic inquiry into the conditions of making.
 
 Starting from uniform wooden boards, each work is generated through a small set of physical operations: cutting, placing, and connecting. Because matter, space, and gravity intervene at every step, the same rules yield non-uniform outcomes.
 
-The series is a physical exploration of the E=mc Thought Principle, a framework for describing how forms emerge, expand, collapse, and reduce.
+The series is a physical exploration of the E=mc Thought Principle, a framework for describing generation, swelling, collapse, and reduction.
 
 (E=mc Thought Principle research — ORCID: [0009-0005-6641-5756](https://orcid.org/0009-0005-6641-5756))
 
