@@ -7,8 +7,6 @@ description: "An artwork series visualizing the E=mc Thought Principle: uniform 
 ## A Rule-Based Sculpture Series
 
 
-**A Rule-Based Sculpture Series**
-
 Cut & Build is an artistic inquiry into the conditions of making.
 
 Starting from uniform wooden boards, each work is generated through a small set of physical operations: cutting, placing, and connecting. Because matter, space, and gravity intervene at every step, the same rules yield non-uniform outcomes.
