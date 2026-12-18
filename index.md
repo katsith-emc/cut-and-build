@@ -7,7 +7,13 @@ description: "An artwork series visualizing the E=mc Thought Principle: uniform 
 ## A Rule-Based Sculpture Series
 
 
-A sculpture series generating non-uniform outcomes from uniform material, through variation in cutting angle — a physical manifestation of the E=mc Thought Principle.
+**A Rule-Based Sculpture Series**
+
+Cut & Build is an artistic inquiry into the conditions of making.
+
+Starting from uniform wooden boards, each work is generated through a small set of physical operations: cutting, placing, and connecting. Because matter, space, and gravity intervene at every step, the same rules yield non-uniform outcomes.
+
+The series is a physical exploration of the E=mc Thought Principle, a framework for describing how forms emerge, expand, collapse, and reduce.
 
 [Archive Log](https://katsith-emc.github.io/cut-and-build/archive-log/)
 
