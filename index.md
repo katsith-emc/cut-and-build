@@ -15,8 +15,6 @@ Starting from uniform wooden boards, each work is generated through a small set 
 
 The series is a physical exploration of the E=mc Thought Principle, a framework for describing how forms emerge, expand, collapse, and reduce.
 
-[Archive Log](https://katsith-emc.github.io/cut-and-build/archive-log/)
-
 (E=mc Thought Principle research — ORCID: [0009-0005-6641-5756](https://orcid.org/0009-0005-6641-5756))
 
 **Structural line — works that make theory visible:**
@@ -35,3 +33,7 @@ The series is a physical exploration of the E=mc Thought Principle, a framework 
 **Experimental work:**
 
 - [Monolith 1 (2026)](./works/monolith-01/)
+
+
+- [Archive Log](https://katsith-emc.github.io/cut-and-build/archive-log/)
+
