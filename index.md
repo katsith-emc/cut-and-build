@@ -13,7 +13,7 @@ Starting from uniform wooden boards, each work is generated through a small set 
 
 The series is a physical exploration of the E=mc Thought Principle, a framework for describing generation, swelling, collapse, and reduction.
 
-[Essay: What Is Making?](https://katsith-emc.github.io/cut-and-build/what-is-making/)
+[Essay: What Is Making?](https://katsith-emc.github.io/cut-and-build/what-is-making/){: style="font-size: 1.25em;"}
 
 (E=mc Thought Principle research — ORCID: [0009-0005-6641-5756](https://orcid.org/0009-0005-6641-5756))
 
