@@ -35,6 +35,6 @@ The series is a physical exploration of the E=mc Thought Principle, a framework 
 - [Monolith 1 (2026)](./works/monolith-01/)
 
 
-[Contact](https://katsith-emc.github.io/cut-and-build/contact/)
+[Contact](https://katsith-emc.github.io/cut-and-build/contact/)\
 [Archive Log](https://katsith-emc.github.io/cut-and-build/archive-log/)
 
